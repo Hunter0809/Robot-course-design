@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+node_modules/
+frontend/.vite-cache/
+
+*.log
+*.pt
+*.pth
+*.onnx
+
+best_ncnn_model/__pycache__/
+best_ncnn_model/model.ncnn.bin

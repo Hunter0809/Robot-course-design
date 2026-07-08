@@ -1,0 +1,29 @@
+description: Ultralytics YOLO26x model trained on /home/user0/public2/qkr/RAICOM/construction-ppe/data.yaml
+author: Ultralytics
+date: '2026-06-25T20:45:42.324564'
+version: 8.4.59
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: helmet
+  1: gloves
+  2: vest
+  3: boots
+  4: goggles
+  5: none
+  6: Person
+  7: no_helmet
+  8: no_goggle
+  9: no_gloves
+  10: no_boots
+args:
+  batch: 1
+  half: false
+channels: 3
+end2end: false
